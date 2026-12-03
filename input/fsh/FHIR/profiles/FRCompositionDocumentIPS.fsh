@@ -4,7 +4,7 @@ Id: fr-composition-document-ips
 Title: "FR Composition Document IPS"
 Description: "Profil Composition du document IPS-FR, derive de FRCompositionDocument."
 
-* meta.profile contains canonicalIPS 1..1 and canonicalEPS 1..1
+* meta.profile contains canonicalIPS 1..1 and canonicalEPS 0..1
 * meta.profile[canonicalIPS] ^short = "Conformité au profil Composition IPS"
 * meta.profile[canonicalIPS] = Canonical(fr-composition-document-ips)
 * meta.profile[canonicalEPS] ^short = "Conformité au profil européen Composition EPS (CompositionEuEps)"

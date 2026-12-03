@@ -170,7 +170,6 @@ Instance: Composition-IPS-FR
 InstanceOf: FRCompositionDocumentIPS
 Usage: #inline
 * meta.profile[canonicalIPS] = Canonical(fr-composition-document-ips)
-* meta.profile[canonicalEPS] = Canonical(composition-eu-eps)
 * meta.lastUpdated = "2025-09-09T13:28:17.000+00:00"
 * id = "09275181-4d85-43b8-89b0-6dd68182bc52"
 * language = #fr-FR

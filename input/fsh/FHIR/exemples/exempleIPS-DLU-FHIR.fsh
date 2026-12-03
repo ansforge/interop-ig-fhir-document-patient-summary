@@ -166,7 +166,6 @@ Instance: Composition-IPS-FR-DLU
 InstanceOf: FRCompositionDocumentIPS
 Usage: #inline
 * meta.profile[canonicalIPS] = Canonical(fr-composition-document-ips)
-* meta.profile[canonicalEPS] = Canonical(composition-eu-eps)
 * meta.lastUpdated = "2024-04-02T11:17:00+01:00"
 * id = "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
 * language = #fr-FR
