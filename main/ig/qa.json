@@ -1,0 +1,20 @@
+{
+  "url" : "https://interop.esante.gouv.fr/ig/fhir/fr-patient-summary/ImplementationGuide/ans.fhir.fr.fr-patient-summary",
+  "name" : "FRPatientSummary",
+  "title" : "Volet de Synthèse Médicale (International Patient Summary - FHIR)",
+  "description" : "Volet de Synthèse Médicale (International Patient Summary) - Spécifications FHIR",
+  "status" : "draft",
+  "package-id" : "ans.fhir.fr.fr-patient-summary",
+  "ig-ver" : "0.1.0",
+  "date" : "Thu, 03 Dec, 2026 15:25:14 +0000",
+  "dateISO8601" : "2026-12-03T15:25:14+00:00",
+  "errs" : 7353,
+  "warnings" : 374,
+  "hints" : 851,
+  "broken-links" : 0,
+  "suppressed-hints" : 117,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 3744777200
+}
